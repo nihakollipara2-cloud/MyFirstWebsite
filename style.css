@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eaf4ff;
+}
+
+nav {
+    background-color: #1565c0;
+    padding: 20px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #1565c0;
+}
+
+button {
+    background-color: #1565c0;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
